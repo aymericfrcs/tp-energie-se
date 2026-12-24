@@ -45,7 +45,7 @@ int main(void) {
         pixels[line][col][1] = (2 * i) % 256;
         pixels[line][col][2] = (6 * i) % 256;
       }
-      printf("[DEBUG]\t line: %d \t col: %d\n", line, col);
+      //printf("[DEBUG]\t line: %d \t col: %d\n", line, col);
     }
   }
 

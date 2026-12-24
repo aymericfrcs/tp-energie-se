@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#define TAILLE 1000
+#define TAILLE 10000
 #define ITERATIONMAX 1000
 
 int main(void)
